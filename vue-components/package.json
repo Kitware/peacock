@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "dependencies": {
-    "copy-webpack-plugin": "6.4.1",
+    "copy-webpack-plugin": "14.0.0",
     "core-js": "3.6.5",
     "monaco-editor": "0.31.0",
     "monaco-editor-webpack-plugin": "7.0.1",
